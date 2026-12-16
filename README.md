@@ -688,7 +688,7 @@
 
 - [archivekeep/archivekeep](https://github.com/archivekeep/archivekeep) - Keep your files archived on multiple places, in a reliable and simple way.
 - [jemcik/JemRec](https://github.com/jemcik/JemRec) - Call recorder for unrooted Android: phone calls and calls in WhatsApp, Telegram, Viber, Google Meet, Zoom, Messenger, imo, WeChat and Google Voice (Android 14+), both sides, and an answering machine t
-- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern, clean-interface Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.
+- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern, clean-interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats
 - [cryptrr/AutoPie](https://github.com/cryptrr/AutoPie) - Swiss Army Knife For Android. Turn Linux commands into Android applets and automations.
 - [potatameister/PaperKnifePlus](https://github.com/potatameister/PaperKnifePlus) - Privacy-first PDF utility Android app: merge, split, rotate, and protect your PDF.
 - [chayanforyou/QuickBall](https://github.com/chayanforyou/QuickBall) - A Quick Action Ball that gives fast access to system controls (volume, brightness, lock) with smart positioning
