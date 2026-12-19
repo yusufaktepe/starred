@@ -667,6 +667,7 @@
 
 ## cli 
 
+- [yusufaktepe/saklasak](https://github.com/yusufaktepe/saklasak) - clipboard history manager for X11 and Wayland
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [tlipinski/rura](https://github.com/tlipinski/rura) - Terminal UI for building shell pipelines
 - [Yakitrak/notesmd-cli](https://github.com/Yakitrak/notesmd-cli) - Obsidian CLI (Community) -  Interact with Obsidian in the terminal!
@@ -865,7 +866,7 @@
 - [sstadick/hck](https://github.com/sstadick/hck) - A sharp cut(1) clone.
 - [cointop-sh/cointop](https://github.com/cointop-sh/cointop) - A fast and lightweight interactive terminal based UI application for tracking cryptocurrencies 🚀 by @miguelmota
 - [vi/websocat](https://github.com/vi/websocat) - Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions
-- [GGP1/kure](https://github.com/GGP1/kure) - CLI password manager with sessions
+- [GGP1/kure](https://github.com/GGP1/kure) - Post-quantum secure CLI password manager with sessions
 - [jhspetersson/fselect](https://github.com/jhspetersson/fselect) - Find files with SQL-like queries
 - [tj/triage](https://github.com/tj/triage) - Interactive command-line GitHub issue & notification triaging tool.
 - [d0c-s4vage/lookatme](https://github.com/d0c-s4vage/lookatme) - An interactive, terminal-based markdown presenter
@@ -948,7 +949,7 @@
 - [rpgp/rpgp](https://github.com/rpgp/rpgp) - OpenPGP implemented in pure Rust, permissively licensed
 - [life4/enc](https://github.com/life4/enc) - 🔑🔒 A modern and friendly CLI alternative to GnuPG: generate and download keys, encrypt, decrypt, and sign text and files, and more.
 - [monero-project/monero](https://github.com/monero-project/monero) - Monero: the secure, private, untraceable cryptocurrency
-- [GGP1/kure](https://github.com/GGP1/kure) - CLI password manager with sessions
+- [GGP1/kure](https://github.com/GGP1/kure) - Post-quantum secure CLI password manager with sessions
 
 ## csharp 
 
@@ -2664,7 +2665,6 @@
 
 ## others 
 
-- [yusufaktepe/saklasak](https://github.com/yusufaktepe/saklasak) - clipboard history manager for X11 and Wayland
 - [Rolv-Apneseth/clipvault](https://github.com/Rolv-Apneseth/clipvault) - Clipboard history manager for Wayland, inspired by cliphist
 - [yusufaktepe/rofi-webnav](https://github.com/yusufaktepe/rofi-webnav) - A native Rofi plugin for accessing browser bookmarks, history and web search.
 - [tip-of-the-week/cpp](https://github.com/tip-of-the-week/cpp) - C++ Tip Of The Week
@@ -3411,7 +3411,7 @@
 - [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) - KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.
 - [arkenfox/user.js](https://github.com/arkenfox/user.js) - Firefox privacy, security and anti-tracking: a comprehensive user.js template for configuration and hardening
 - [monero-project/monero](https://github.com/monero-project/monero) - Monero: the secure, private, untraceable cryptocurrency
-- [GGP1/kure](https://github.com/GGP1/kure) - CLI password manager with sessions
+- [GGP1/kure](https://github.com/GGP1/kure) - Post-quantum secure CLI password manager with sessions
 - [TrackerControl/tracker-control-android](https://github.com/TrackerControl/tracker-control-android) - TrackerControl Android: monitor and control trackers and ads.
 - [StevenBlack/hosts](https://github.com/StevenBlack/hosts) - 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.
 
@@ -3788,7 +3788,7 @@
 - [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) - KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.
 - [arkenfox/user.js](https://github.com/arkenfox/user.js) - Firefox privacy, security and anti-tracking: a comprehensive user.js template for configuration and hardening
 - [monero-project/monero](https://github.com/monero-project/monero) - Monero: the secure, private, untraceable cryptocurrency
-- [GGP1/kure](https://github.com/GGP1/kure) - CLI password manager with sessions
+- [GGP1/kure](https://github.com/GGP1/kure) - Post-quantum secure CLI password manager with sessions
 - [getsops/sops](https://github.com/getsops/sops) - Simple and flexible tool for managing secrets
 - [mufeedvh/binserve](https://github.com/mufeedvh/binserve) - A fast production-ready static web server with TLS (HTTPS), routing, hot reloading, caching, templating, and security in a single-binary you can set up with zero code.
 - [jedisct1/piknik](https://github.com/jedisct1/piknik) - Copy/paste anything over the network.
